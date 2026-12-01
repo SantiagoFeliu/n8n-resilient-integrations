@@ -62,3 +62,7 @@ python3 tests/validate_repo.py
 ## License
 
 MIT. See `LICENSE`.
+
+## Community and contributions
+
+Import the synthetic workflows into a test workspace and share reproducible compatibility reports or proposals for additional failure-handling examples. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
